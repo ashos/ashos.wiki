@@ -1,0 +1,1 @@
+[Object-oriented design patterns in the kernel, part 1](https://lwn.net/Articles/444910/)
